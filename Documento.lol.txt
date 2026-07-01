@@ -1,0 +1,11 @@
+import os
+os.system("cls")
+
+print("hola wkos")
+
+print("Menu")
+print("1. water")
+print("2. food")
+print("3. exit")
+
+opcion = int(input("Select one: "))
