@@ -9,3 +9,8 @@ print("2. food")
 print("3. exit")
 
 opcion = int(input("Select one: "))
+
+if opcion <= 0 or opcion >= 4:
+	print("Error, you're stupid")
+else:
+	print("You're a good boy")
